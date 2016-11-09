@@ -6,4 +6,7 @@ Eclipse is a massive community. Java is a complicated language. Finding the shin
 
 "Every" project in Eclipse has a continuous integration instance running behind the scenes and building every Gerrit changeset. These are known as HIPP (Hudson Instance Per Project). Hudson was the precursor to Jenkins and has been open-sourced to Eclipse Foundation. To find a project of interest, start with [https://hudson.eclipse.org](https://hudson.eclipse.org)
 
-If you are just browsing on your smartphone or tablet, you can find code on [https://git.eclipse.org/c/](https://git.eclipse.org/c/)
+If you are just browsing on your smartphone or tablet, you can find code on [https://git.eclipse.org/c/](https://git.eclipse.org/c/):
+
+CDT: [https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/](https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/)
+Linux Tools: [https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/](https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/)
