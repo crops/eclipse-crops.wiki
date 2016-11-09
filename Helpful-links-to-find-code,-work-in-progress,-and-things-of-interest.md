@@ -8,5 +8,5 @@ Eclipse is a massive community. Java is a complicated language. Finding the shin
 
 If you are just browsing on your smartphone or tablet, you can find code on [https://git.eclipse.org/c/](https://git.eclipse.org/c/):
 
-CDT: [https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/](https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/)
-Linux Tools: [https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/](https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/)
+* CDT: [https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/](https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/)
+* Linux Tools: [https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/](https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/)
