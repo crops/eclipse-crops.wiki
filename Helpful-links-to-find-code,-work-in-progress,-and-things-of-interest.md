@@ -3,3 +3,5 @@ Eclipse is a massive community. Java is a complicated language. Finding the shin
 [Doug Schaefer's blog](https://cdtdoug.ca) -- originally with Wind River, Doug is now with QNX/Blackberry. He is one of the key forces behind CDT. His recent work on Arduino C++, Qt, CMake, the "new template engine" and the "new build engine" are significant improvements to the CDT workflow and UX.
 
 [Top level Gerrit Review for all of Eclipse](https://git.eclipse.org/r/#/q/status:open) -- This is where to push new code and where to find out what is in the works.
+
+"Every" project in Eclipse has a continuous integration instance running behind the scenes and building every Gerrit changeset. These are known as HIPP (Hudson Instance Per Project). Hudson was the precursor to Jenkins and has been open-sourced to Eclipse Foundation. To find a project of interest, start with [https://hudson.eclipse.org](https://hudson.eclipse.org)
