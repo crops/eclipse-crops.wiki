@@ -5,3 +5,5 @@ Welcome to the eclipse-crops wiki!
 [Cleaning your development environment](https://github.com/crops/eclipse-crops/wiki/Cleaning-your-development-environment)
 
 [Developer etiquette](https://github.com/crops/eclipse-crops/wiki/Developer-etiquette)
+
+[UI Testing](https://github.com/crops/eclipse-crops/wiki/UI-Testing)
