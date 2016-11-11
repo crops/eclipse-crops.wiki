@@ -14,5 +14,8 @@
 
 ```
 NOTE:  
-      If you are importing an existing project, you will probably NOT want to _Copy into existing workspace_, as it is highly recommended to keep your workspace and your source tree completely separated. If you are creating a new project you will want to create it in a new branch where you cloned *eclipse-crops*, so uncheck _Use default location_
+      If you are importing an existing project, you will probably NOT want to "Copy into existing workspace", 
+      as it is highly recommended to keep your workspace and your source tree completely separated. If you are
+      creating a new project you will want to create it in a new branch where you cloned 'eclipse-crops', so
+      uncheck "Use default location"
 ```
