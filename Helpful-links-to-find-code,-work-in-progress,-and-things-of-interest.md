@@ -13,3 +13,8 @@ If you are just browsing on your smartphone or tablet, you can find code on [htt
 
 * CDT: [https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/](https://git.eclipse.org/c/cdt/org.eclipse.cdt.git/)
 * Linux Tools: [https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/](https://git.eclipse.org/c/linuxtools/org.eclipse.linuxtools.git/)
+
+#### Maven/Tycho
+Like many other Eclipse projects, we are using Maven as the build tool for eclipse-crops. We are using the Tycho plugins in particular, which integrate Eclipse plugins/features/etc. into Maven.
+
+* [https://wiki.eclipse.org/Tycho/Packaging_Types](https://wiki.eclipse.org/Tycho/Packaging_Types)
